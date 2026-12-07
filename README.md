@@ -1,16 +1,17 @@
-# Service Report V1.4 (Jaibot + PLT)
+# Service Report V1.5
 
-Upload all files from this ZIP to the root of the existing GitHub Pages repository, replacing the old V1.3 files. Do not upload the ZIP itself. Open the existing HTTPS URL and reload. The service worker cache version has changed.
+## Installatie / GitHub Pages
+Upload de **uitgepakte** bestanden naar de root van je bestaande GitHub Pages-repository, vervang de oude bestanden en commit. Open daarna de bestaande HTTPS-link opnieuw. Wis geen browsergegevens.
 
-## New
-- Select Jaibot 14/15/16 or PLT 400/PLT 300/other PLT.
-- Summary with count of findings and open actions.
-- Optional follow-up action for findings requiring action.
-- Two-column photo thumbnails, optional photo captions.
-- Text suggestion with approval: **only simple capitalization, spacing and punctuation**. No AI rewriting or invented technical conclusions.
-- Independent PDF generation with embedded JPEG photos, no printing required.
-- Word export with explicit image widths.
-- Locally import V1.3 report history from the same browser origin when available.
+## Nieuw
+- Concepten in IndexedDB, met automatisch opslaan na circa 650 ms zonder typen.
+- Direct opslaan bij foto's, navigatie en scherm vergrendelen (voor zover de browser tijd geeft).
+- Opslaan en afsluiten, concepten later hervatten en aanpassen.
+- Rapporten blijven beschikbaar na afronden; opnieuw bewerken verhoogt het versienummer bij de volgende afronding.
+- PDF en Word rechtstreeks delen via Android Web Share API met bestand, indien ondersteund. Anders downloaden.
+- Jaibot en PLT, samenvatting, acties, foto's en bijschriften.
 
-## Important
-All records and photographs are stored in browser localStorage. This is not a backed-up database and can run out of space. Export reports promptly. No customer data is sent to a third-party AI service. Dutch accented characters may be transliterated in PDF text (Word retains them). PDF images are embedded. Long findings and large photo sets may span pages. Test on Android before real service use.
+## Belangrijk
+IndexedDB is lokale opslag, geen back-up. Verwijder geen sitegegevens; bij verlies of vervanging van de telefoon zijn gegevens mogelijk weg. Voor zakelijk gebruik eerst testen met fictieve gegevens en afstemmen met IT over toegestane opslag en delen. De Word-export is HTML-gebaseerd .doc; sommige Word-versies kunnen opmaak afwijkend weergeven. PDF wordt lokaal opgebouwd en heeft eenvoudige lettertypeondersteuning. De versie is syntactisch gecontroleerd, maar niet op jouw Android getest.
+
+De app probeert bestaande V1.3/V1.4-data te importeren wanneer die onder dezelfde website-origin en bekende opslagkeys staat. Controleer de historie vóór je oude gegevens verwijdert.
